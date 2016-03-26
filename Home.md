@@ -42,7 +42,7 @@ precedence | symbol          | description           | example                  
 2          | `==`            | equal                 | `a == b -> true`                   | -
 2          | `!=`            | unequal               | `a != b -> false`                  | -
 2          | `<`             | smaller than          | `a < b -> false`                   | -
-2          | `>`             | larger than           | `a > b` -> false`                  | -
+2          | `>`             | larger than           | `a > b -> false`                  | -
 2          | `<=`            | smaller or equal      | `a <= b -> true`                   | -
 2          | `>=`            | larger or equal       | `a >= b -> true`                   | -
 3          | `%`             | modulo                | `11 % 3 -> 1`                      | -
