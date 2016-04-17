@@ -9,5 +9,5 @@ boolean  | boolean data type             | `true`                      | v0.0.3+
 function | function type                 | `func f(x) { return x^2; }` | -
 list     | list type                     | `[1, 2, 3]`                 | -
 map      | hashmap type                  | `{ "no": true }`            | -
-null     | null type                     | `null`                      | v0.0.3+
 set      | set type                      | `{1, 2, 3}`                 | -
+null     | null type                     | `null`                      | v0.0.3+
