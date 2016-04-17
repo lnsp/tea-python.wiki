@@ -11,3 +11,4 @@ list     | list type                     | `[1, 2, 3]`                 | -
 map      | hashmap type                  | `{ "no": true }`            | -
 set      | set type                      | `{1, 2, 3}`                 | -
 null     | null type                     | `null`                      | v0.0.3+
+object   | object type                   | -                           | -
