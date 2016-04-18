@@ -5,7 +5,7 @@ precedence | symbol                    | description           | example        
 ---------- | ------------------------- | --------------------- | -------------------------------------------- | ----------- | ----------
 n/a        | `;`                       | statement             | `2 + 3;`                                     | v0.0.4+     | n/a
 n/a        | `{, }`                    | block                 | `{ ... }`                                    | v0.0.4+     | n/a
-n/a | `var` | declaration | `var x` | v0.0.4+
+n/a | `var` | declaration | `var x` | v0.0.4+ | `decl`
 0          | `=`                       | assignment            | `a = 3 -> 3`                                 | v0.0.4+           | `asgn`
 0          | `+=`                      | assignment (add)      | `a += 3 -> 6`                                | -           | `asgn_add`
 0          | `-=`                      | assignment (subtract) | `a -= 3 -> 0`                                | -           | `asgn_sub`
