@@ -19,10 +19,10 @@ n/a        | `{, }`                    | block                 | `{ ... }`      
 2          | `!=`                      | unequal               | `a != b -> false`                            | -           | `neq`
 2          | `<`                       | smaller than          | `a < b -> false`                             | -           | `sm`
 2          | `>`                       | larger than           | `a > b -> false`                             | -           | `lg`
-2          | `<=`                      | smaller or equal      | `a <= b -> true`                             | -           | `se`
-2          | `>=`                      | larger or equal       | `a >= b -> true`                             | -           | `le`
+2          | `<=`                      | smaller or equal      | `a <= b -> true`                             | -           | `sme`
+2          | `>=`                      | larger or equal       | `a >= b -> true`                             | -           | `lge`
 3          | `%`                       | modulo                | `11 % 3 -> 1`                                | -           | `mod`
-4          | `:`                       | type                  | `(a + b): int`                               | v0.0.4+     | `tycv`
+4          | `:`                       | type                  | `(a + b): int`                               | v0.0.4+     | n/a
 4          | `+`                       | add                   | `3 + 4 -> 7`                                 | v0.0.4+     | `add`
 4          | `-`                       | subtract              | `4 - 3 -> 1`                                 | v0.0.4+     | `sub`
 5          | `*`                       | multiply              | `4 * 3 -> 12`                                | v0.0.4+           | `mul`
