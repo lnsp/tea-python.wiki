@@ -1,14 +1,18 @@
 **sequence** ::= (*statement*)*
 
-**statement** ::= *declaration*; | *assignment*; | *expression*; | *while*
+**statement** ::= (var *declaration*); | *assignment*; | *expression*; | *while* | *for* | *if* | { *sequence* }
 
-**declaration** ::= var *identifier*(: *type*)? = *expression*
+**declaration** ::= *identifier* (, *identifier*)* (: *type*)? = *expression*
 
 **assignment** ::= *identifier* = *expression*
 
 **while** ::= while (*expression*) { *sequence* }
 
-**expression** ::= *expression* *binop* *expression* | *unop* *expression* | *number* | *string* | *identifier* | (*expression*)
+**for** ::= for (*declaration*; *expression*; *expression*) { *sequence* }
+
+**if** ::= if (*expression*) { *sequence* } ( else ( *if* | { *sequence* } ) )?
+
+**expression** ::= *expression* *binop* *expression* | *unop* *expression* | *number* | *string* | *constant* | *identifier* | (*expression*)
 
 **binop** ::= + | - | * | /
 
